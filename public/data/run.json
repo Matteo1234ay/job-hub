@@ -3,17 +3,15 @@
     "Arbeitnow": {
       "ok": true,
       "count": 300,
-      "requests": 0,
-      "cache_used": true,
-      "cache_fresh": true,
+      "requests": 1,
+      "cache_used": false,
       "source_kind": "aggregator"
     },
     "RemoteOK": {
       "ok": true,
       "count": 100,
-      "requests": 0,
-      "cache_used": true,
-      "cache_fresh": true,
+      "requests": 1,
+      "cache_used": false,
       "source_kind": "aggregator"
     },
     "Web discovery": {
@@ -25,12 +23,12 @@
     }
   },
   "fetched": 469,
-  "rejected_irrelevant": 422,
+  "rejected_irrelevant": 423,
   "rejected_expired": 0,
   "deduplicated": 0,
-  "published": 47,
+  "published": 46,
   "stale_data": false,
   "priority_kept": 14,
-  "generated_at": "2026-11-29T16:12:33.808821+00:00",
+  "generated_at": "2026-11-30T18:59:58.782809+00:00",
   "pipeline": "v2"
 }
